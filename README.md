@@ -1,6 +1,8 @@
 # BRACE: Bayesian Regression with Agglomerated Compositional Effects
 
+
 **Code author**: Satabdi Saha
+
 Code accompanying the paper **"Flexible aggregation of compositional predictors with shared effects for microbiome association analysis"**.
 
 **Authors:** Satabdi Saha, Liangliang Zhang, Michele Guindani, Kim-Anh Do, Christine B. Peterson
